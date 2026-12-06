@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Keeper's Last Light — a point and click adventure</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="scene" width="1280" height="800" aria-label="The lighthouse keeper's cottage"></canvas>
+    <div id="tooltip" hidden></div>
+    <div id="objective"><span id="objective-text">Light the lamp before the ship reaches the rocks.</span></div>
+    <div id="dialogue" class="panel" hidden>
+      <div id="speaker">Bram</div>
+      <div id="dialogue-text"></div>
+      <div id="dialogue-hint">click or press Enter to continue</div>
+    </div>
+    <div id="inventory" class="panel" aria-label="Inventory">
+      <div id="inventory-label">Satchel</div>
+      <div id="inventory-slots"></div>
+      <div id="inventory-hint">click an object, then click where to use it</div>
+    </div>
+    <div id="ending" class="panel" hidden>
+      <div id="ending-title">The Light Is Lit</div>
+      <div id="ending-text"></div>
+      <div id="ending-stats"></div>
+      <button id="play-again" type="button">Play again</button>
+    </div>
+    <div id="toast" hidden></div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
